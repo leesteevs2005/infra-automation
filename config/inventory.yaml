@@ -1,0 +1,24 @@
+# Inventário de Servidores e Tarefas de Automação
+servers:
+  - host: "192.168.1.100"
+    user: "ubuntu"
+    password: "sua_senha_aqui" # Opcional se usar chave SSH
+    # key_path: "/caminho/para/sua/chave.pem"
+
+tasks:
+  users:
+    - username: "dev_user"
+      password: "dev_password_123"
+      groups: ["sudo", "docker"]
+    - username: "test_user"
+      password: "test_password_123"
+  
+  packages:
+    - "nginx"
+    - "git"
+    - "curl"
+  
+  services:
+    - name: "nginx"
+      action: "start"
+      enable: true
